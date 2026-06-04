@@ -1,0 +1,14 @@
+<!-- ФОРМА ПОИСКА -->
+<form action="/search" method="get" class="search-form">
+    <input type="text" name="q" placeholder="Поиск по задачам..." value="{{ search_query or '' }}">
+    <button type="submit">🔍 Найти</button>
+</form>
+
+<!-- БЛОК СОРТИРОВКИ -->
+<p>
+    📅 <a href="/sort/date">По дате (новые)</a> |
+    ✅ <a href="/sort/status">По статусу</a> |
+    ⭐ <a href="/sort/priority">По приоритету</a> |
+    🔤 <a href="/sort/alpha">По алфавиту</a>
+</p>
+<hr>
